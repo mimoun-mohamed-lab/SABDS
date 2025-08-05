@@ -1,0 +1,21 @@
+[project]
+name = "sadbs"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Mimoun",email = "mim.mohamed33@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "streamlit (>=1.47.1,<2.0.0)",
+    "jellyfish (>=1.2.0,<2.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "sadbs_src", from = "src"}]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
